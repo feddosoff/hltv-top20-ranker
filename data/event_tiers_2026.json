@@ -1,0 +1,270 @@
+{
+ "year": 2026,
+ "rule": "super_elite: задано пользователем; elite: Big event по HLTV и >=6 команд топ-10 (или >=5 при 8 участниках); остальное medium",
+ "events": [
+  {
+   "event_id": 8047,
+   "slug": "pgl-cluj-napoca-2026",
+   "big": true,
+   "head": "Feb 14th - Feb 22nd 2026\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 4,
+   "top10": 9,
+   "top20": 15,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8048,
+   "slug": "pgl-bucharest-2026",
+   "big": false,
+   "head": "Apr 4th - Apr 11th 2026\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 1,
+   "top10": 3,
+   "top20": 8,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8049,
+   "slug": "pgl-astana-2026",
+   "big": true,
+   "head": "May 9th - May 17th 2026\t$1,600,000\t16\t",
+   "teams": 16,
+   "top5": 3,
+   "top10": 6,
+   "top20": 10,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8050,
+   "slug": "pgl-masters-bucharest-2026",
+   "big": true,
+   "head": "Oct 24th - Oct 31st 2026\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8057,
+   "slug": "starladder-starseries-fall-2026",
+   "big": true,
+   "head": "Sep 17th - Sep 20th 2026\t$500,000\t8\t",
+   "teams": 8,
+   "top5": 3,
+   "top10": 5,
+   "top20": 7,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8240,
+   "slug": "iem-krakw-2026",
+   "big": true,
+   "head": "Jan 31st - Feb 8th 2026\t$1,222,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 10,
+   "top20": 13,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8242,
+   "slug": "iem-rio-2026",
+   "big": true,
+   "head": "Apr 13th - Apr 19th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 4,
+   "top10": 7,
+   "top20": 11,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8243,
+   "slug": "iem-atlanta-2026",
+   "big": true,
+   "head": "May 11th - May 17th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 2,
+   "top10": 4,
+   "top20": 9,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8244,
+   "slug": "esl-pro-league-season-24",
+   "big": true,
+   "head": "Oct 3rd - Oct 11th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 11,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8245,
+   "slug": "iem-beijing-2026",
+   "big": true,
+   "head": "Nov 2nd - Nov 8th 2026\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 3,
+   "top10": 7,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8246,
+   "slug": "blast-bounty-2026-season-1-finals",
+   "big": true,
+   "head": "Jan 22nd - Jan 25th 2026\t$772,500\t8\t",
+   "teams": 8,
+   "top5": 3,
+   "top10": 4,
+   "top20": 8,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8247,
+   "slug": "blast-bounty-2026-season-2-finals",
+   "big": false,
+   "head": "Jul 30th - Aug 2nd 2026\t$740,000\t8\t",
+   "teams": 8,
+   "top5": 1,
+   "top10": 2,
+   "top20": 7,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8248,
+   "slug": "blast-open-rotterdam-2026",
+   "big": true,
+   "head": "Mar 18th - Mar 29th 2026\t$1,100,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8249,
+   "slug": "blast-open-porto-2026",
+   "big": true,
+   "head": "Aug 26th - Sep 6th 2026\t$1,100,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8250,
+   "slug": "blast-rivals-2026-season-1",
+   "big": true,
+   "head": "Apr 29th - May 3rd 2026\t$1,000,000\t8\t",
+   "teams": 8,
+   "top5": 3,
+   "top10": 5,
+   "top20": 7,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8251,
+   "slug": "blast-rivals-2026-season-2",
+   "big": true,
+   "head": "Nov 11th - Nov 15th 2026\t$1,000,000\t8\t",
+   "teams": 8,
+   "top5": 4,
+   "top10": 6,
+   "top20": 8,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8261,
+   "slug": "esports-world-cup-2026",
+   "big": true,
+   "head": "Aug 12th - Aug 23rd 2026\t$2,000,000\t32\t",
+   "teams": 32,
+   "top5": 5,
+   "top10": 10,
+   "top20": 19,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8263,
+   "slug": "cs-asia-championships-2026",
+   "big": false,
+   "head": "May 20th - May 24th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 1,
+   "top10": 4,
+   "top20": 8,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8266,
+   "slug": "fissure-playground-3",
+   "big": false,
+   "head": "Sep 8th - Sep 13th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 1,
+   "top10": 3,
+   "top20": 11,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8301,
+   "slug": "iem-cologne-major-2026",
+   "big": true,
+   "head": "Jun 11th - Jun 21st 2026\t$1,170,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 10,
+   "top20": 14,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8302,
+   "slug": "pgl-major-singapore-2026",
+   "big": true,
+   "head": "Dec 2nd - Dec 13th 2026\t$1,170,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 14,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8413,
+   "slug": "esl-pro-league-season-23-finals",
+   "big": true,
+   "head": "Mar 13th - Mar 15th 2026\t$776,000\t8\t",
+   "teams": 8,
+   "top5": 1,
+   "top10": 5,
+   "top20": 7,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8914,
+   "slug": "xse-pro-league-guangzhou-2026",
+   "big": false,
+   "head": "Jul 1st - Jul 12th 2026\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 0,
+   "top10": 2,
+   "top20": 5,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8932,
+   "slug": "thunderpick-world-championship-2026",
+   "big": true,
+   "head": "Oct 14th - Oct 18th 2026\t$1,000,000\t8\t",
+   "teams": 8,
+   "top5": 2,
+   "top10": 4,
+   "top20": 7,
+   "tier": "medium"
+  }
+ ]
+}

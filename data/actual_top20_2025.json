@@ -1,0 +1,106 @@
+{
+ "year": 2025,
+ "source": "https://www.hltv.org/players/top20/2025",
+ "top20": [
+  {
+   "rank": 1,
+   "nick": "ZywOo",
+   "player_id": 11893
+  },
+  {
+   "rank": 2,
+   "nick": "donk",
+   "player_id": 21167
+  },
+  {
+   "rank": 3,
+   "nick": "ropz",
+   "player_id": 11816
+  },
+  {
+   "rank": 4,
+   "nick": "m0NESY",
+   "player_id": 19230
+  },
+  {
+   "rank": 5,
+   "nick": "sh1ro",
+   "player_id": 16920
+  },
+  {
+   "rank": 6,
+   "nick": "molodoy",
+   "player_id": 24144
+  },
+  {
+   "rank": 7,
+   "nick": "flameZ",
+   "player_id": 16693
+  },
+  {
+   "rank": 8,
+   "nick": "frozen",
+   "player_id": 9960
+  },
+  {
+   "rank": 9,
+   "nick": "KSCERATO",
+   "player_id": 15631
+  },
+  {
+   "rank": 10,
+   "nick": "Spinx",
+   "player_id": 18221
+  },
+  {
+   "rank": 11,
+   "nick": "Twistzz",
+   "player_id": 10394
+  },
+  {
+   "rank": 12,
+   "nick": "mezii",
+   "player_id": 18462
+  },
+  {
+   "rank": 13,
+   "nick": "Senzu",
+   "player_id": 20903
+  },
+  {
+   "rank": 14,
+   "nick": "XANTARES",
+   "player_id": 7938
+  },
+  {
+   "rank": 15,
+   "nick": "YEKINDAR",
+   "player_id": 13915
+  },
+  {
+   "rank": 16,
+   "nick": "xertioN",
+   "player_id": 20312
+  },
+  {
+   "rank": 17,
+   "nick": "torzsi",
+   "player_id": 18072
+  },
+  {
+   "rank": 18,
+   "nick": "NiKo",
+   "player_id": 3741
+  },
+  {
+   "rank": 19,
+   "nick": "iM",
+   "player_id": 14759
+  },
+  {
+   "rank": 20,
+   "nick": "b1t",
+   "player_id": 18987
+  }
+ ]
+}

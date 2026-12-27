@@ -1,0 +1,47 @@
+{
+ "event": "pgl-major-singapore-2026",
+ "event_id": 8302,
+ "tier": "super_elite",
+ "singapore_evp_official": true,
+ "checked_at": "2026-12-18",
+ "source": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
+ "mvp": "molodoy",
+ "evp": [
+  {
+   "nick": "KSCERATO",
+   "player_id": 15631
+  },
+  {
+   "nick": "w0nderful",
+   "player_id": 20127
+  },
+  {
+   "nick": "HeavyGod",
+   "player_id": 20447
+  },
+  {
+   "nick": "ZywOo",
+   "player_id": 11893
+  },
+  {
+   "nick": "b1t",
+   "player_id": 18987
+  },
+  {
+   "nick": "makazze",
+   "player_id": 22673
+  },
+  {
+   "nick": "xfl0ud",
+   "player_id": 19187
+  },
+  {
+   "nick": "donk",
+   "player_id": 21167
+  },
+  {
+   "nick": "Krimbo",
+   "player_id": 19899
+  }
+ ]
+}

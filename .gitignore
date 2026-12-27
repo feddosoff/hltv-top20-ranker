@@ -1,0 +1,12 @@
+# Raw third-party scraped pages & backups (excluded from public repo)
+data/raw/
+data/backup_*/
+
+# Local tooling / virtualenvs
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.agents/
+.claude/
+.project/

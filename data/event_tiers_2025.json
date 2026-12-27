@@ -1,0 +1,270 @@
+{
+ "year": 2025,
+ "rule": "super_elite: задано пользователем; elite: Big event по HLTV и >=6 команд топ-10 (или >=5 при 8 участниках); остальное medium",
+ "events": [
+  {
+   "event_id": 7902,
+   "slug": "blasttv-austin-major-2025",
+   "big": true,
+   "head": "Jun 12th - Jun 22nd 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 4,
+   "top10": 8,
+   "top20": 12,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 7904,
+   "slug": "blast-open-lisbon-2025",
+   "big": true,
+   "head": "Mar 19th - Mar 30th 2025\t$400,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 10,
+   "top20": 13,
+   "tier": "elite"
+  },
+  {
+   "event_id": 7905,
+   "slug": "blast-rivals-2025-season-1",
+   "big": true,
+   "head": "Apr 30th - May 4th 2025\t$350,000\t8\t",
+   "teams": 8,
+   "top5": 3,
+   "top10": 5,
+   "top20": 6,
+   "tier": "elite"
+  },
+  {
+   "event_id": 7908,
+   "slug": "blast-rivals-2025-season-2",
+   "big": true,
+   "head": "Nov 12th - Nov 16th 2025\t$350,000\t8\t",
+   "teams": 8,
+   "top5": 4,
+   "top10": 5,
+   "top20": 6,
+   "tier": "elite"
+  },
+  {
+   "event_id": 7909,
+   "slug": "blast-bounty-2025-season-1-finals",
+   "big": true,
+   "head": "Jan 23rd - Jan 26th 2025\t$500,000\t8\t",
+   "teams": 8,
+   "top5": 4,
+   "top10": 4,
+   "top20": 8,
+   "tier": "medium"
+  },
+  {
+   "event_id": 7910,
+   "slug": "blast-bounty-2025-season-2-finals",
+   "big": true,
+   "head": "Aug 14th - Aug 17th 2025\t$500,000\t8\t",
+   "teams": 8,
+   "top5": 4,
+   "top10": 5,
+   "top20": 8,
+   "tier": "elite"
+  },
+  {
+   "event_id": 7912,
+   "slug": "blast-open-london-2025-finals",
+   "big": true,
+   "head": "Sep 5th - Sep 7th 2025\t$330,000\t6\t",
+   "teams": 6,
+   "top5": 3,
+   "top10": 4,
+   "top20": 5,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8027,
+   "slug": "cs-asia-championships-2025",
+   "big": false,
+   "head": "Oct 14th - Oct 19th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 0,
+   "top10": 1,
+   "top20": 7,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8034,
+   "slug": "iem-katowice-2025",
+   "big": true,
+   "head": "Feb 1st - Feb 9th 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 10,
+   "top20": 15,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8036,
+   "slug": "iem-melbourne-2025",
+   "big": true,
+   "head": "Apr 21st - Apr 27th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 3,
+   "top10": 7,
+   "top20": 14,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8037,
+   "slug": "iem-dallas-2025",
+   "big": true,
+   "head": "May 19th - May 25th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 4,
+   "top10": 8,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8038,
+   "slug": "iem-cologne-2025",
+   "big": true,
+   "head": "Jul 26th - Aug 3rd 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 14,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8039,
+   "slug": "esports-world-cup-2025",
+   "big": true,
+   "head": "Aug 20th - Aug 24th 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 8,
+   "top20": 16,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8040,
+   "slug": "esl-pro-league-season-22",
+   "big": true,
+   "head": "Oct 4th - Oct 12th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 13,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8041,
+   "slug": "iem-chengdu-2025",
+   "big": true,
+   "head": "Nov 3rd - Nov 9th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 14,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8042,
+   "slug": "starladder-budapest-major-2025",
+   "big": true,
+   "head": "Dec 4th - Dec 14th 2025\t$1,170,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 9,
+   "top20": 13,
+   "tier": "super_elite"
+  },
+  {
+   "event_id": 8043,
+   "slug": "pgl-cluj-napoca-2025",
+   "big": true,
+   "head": "Feb 14th - Feb 23rd 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 1,
+   "top10": 5,
+   "top20": 11,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8044,
+   "slug": "pgl-bucharest-2025",
+   "big": true,
+   "head": "Apr 6th - Apr 13th 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 1,
+   "top10": 6,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8045,
+   "slug": "pgl-astana-2025",
+   "big": true,
+   "head": "May 10th - May 18th 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 2,
+   "top10": 6,
+   "top20": 12,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8046,
+   "slug": "pgl-masters-bucharest-2025",
+   "big": false,
+   "head": "Oct 26th - Nov 1st 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 0,
+   "top10": 2,
+   "top20": 9,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8063,
+   "slug": "fissure-playground-1",
+   "big": false,
+   "head": "Jul 15th - Jul 20th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 0,
+   "top10": 2,
+   "top20": 9,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8064,
+   "slug": "fissure-playground-2",
+   "big": true,
+   "head": "Sep 12th - Sep 21st 2025\t$1,250,000\t16\t",
+   "teams": 16,
+   "top5": 2,
+   "top10": 6,
+   "top20": 15,
+   "tier": "elite"
+  },
+  {
+   "event_id": 8067,
+   "slug": "thunderpick-world-championship-2025",
+   "big": false,
+   "head": "Oct 15th - Oct 19th 2025\t$850,000\t8\t",
+   "teams": 8,
+   "top5": 1,
+   "top10": 4,
+   "top20": 4,
+   "tier": "medium"
+  },
+  {
+   "event_id": 8292,
+   "slug": "esl-pro-league-season-21",
+   "big": true,
+   "head": "Mar 7th - Mar 16th 2025\t$1,000,000\t16\t",
+   "teams": 16,
+   "top5": 5,
+   "top10": 8,
+   "top20": 14,
+   "tier": "elite"
+  }
+ ]
+}
