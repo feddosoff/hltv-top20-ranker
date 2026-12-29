@@ -1,0 +1,462 @@
+{
+ "version": "v2",
+ "predict_year": 2026,
+ "seed": 2026,
+ "n_sim": 10000,
+ "sigma": 1.2,
+ "expected_points_raw_order": 68.8531,
+ "expected_points_optimised": 68.8531,
+ "slots": [
+  {
+   "slot": 1,
+   "player_id": 11893,
+   "nick": "ZywOo",
+   "team": "Vitality",
+   "expected_points": 5.0,
+   "base_rank": 1,
+   "base_score": 49.086453850471614,
+   "p_top20": 1.0,
+   "rank_p10": 1,
+   "rank_p90": 1
+  },
+  {
+   "slot": 2,
+   "player_id": 21167,
+   "nick": "donk",
+   "team": "Spirit",
+   "expected_points": 4.9558,
+   "base_rank": 2,
+   "base_score": 36.897341552172044,
+   "p_top20": 1.0,
+   "rank_p10": 2,
+   "rank_p90": 2
+  },
+  {
+   "slot": 3,
+   "player_id": 19230,
+   "nick": "m0NESY",
+   "team": "Falcons",
+   "expected_points": 4.718800000000001,
+   "base_rank": 3,
+   "base_score": 31.16177688716451,
+   "p_top20": 1.0,
+   "rank_p10": 3,
+   "rank_p90": 4
+  },
+  {
+   "slot": 4,
+   "player_id": 15631,
+   "nick": "KSCERATO",
+   "team": "FURIA",
+   "expected_points": 4.3542,
+   "base_rank": 4,
+   "base_score": 27.996617929214658,
+   "p_top20": 1.0,
+   "rank_p10": 3,
+   "rank_p90": 5
+  },
+  {
+   "slot": 5,
+   "player_id": 24144,
+   "nick": "molodoy",
+   "team": "FURIA",
+   "expected_points": 4.3308,
+   "base_rank": 5,
+   "base_score": 26.043938222307236,
+   "p_top20": 0.9999999999999999,
+   "rank_p10": 4,
+   "rank_p90": 6
+  },
+  {
+   "slot": 6,
+   "player_id": 11816,
+   "nick": "ropz",
+   "team": "Vitality",
+   "expected_points": 4.6488,
+   "base_rank": 6,
+   "base_score": 23.6448710002769,
+   "p_top20": 1.0,
+   "rank_p10": 5,
+   "rank_p90": 6
+  },
+  {
+   "slot": 7,
+   "player_id": 16693,
+   "nick": "flameZ",
+   "team": "Vitality",
+   "expected_points": 4.594899999999999,
+   "base_rank": 7,
+   "base_score": 20.018439673531866,
+   "p_top20": 1.0,
+   "rank_p10": 7,
+   "rank_p90": 8
+  },
+  {
+   "slot": 8,
+   "player_id": 20127,
+   "nick": "w0nderful",
+   "team": "Natus Vincere",
+   "expected_points": 4.5666,
+   "base_rank": 8,
+   "base_score": 18.23916723799081,
+   "p_top20": 1.0,
+   "rank_p10": 7,
+   "rank_p90": 8
+  },
+  {
+   "slot": 9,
+   "player_id": 16920,
+   "nick": "sh1ro",
+   "team": "Spirit",
+   "expected_points": 4.222999999999999,
+   "base_rank": 9,
+   "base_score": 15.05779153693522,
+   "p_top20": 0.9999999999999999,
+   "rank_p10": 9,
+   "rank_p90": 11
+  },
+  {
+   "slot": 10,
+   "player_id": 18987,
+   "nick": "b1t",
+   "team": "Natus Vincere",
+   "expected_points": 2.8759000000000006,
+   "base_rank": 10,
+   "base_score": 13.29877017417786,
+   "p_top20": 1.0,
+   "rank_p10": 9,
+   "rank_p90": 14
+  },
+  {
+   "slot": 11,
+   "player_id": 24177,
+   "nick": "kyousuke",
+   "team": "Falcons",
+   "expected_points": 2.6627,
+   "base_rank": 11,
+   "base_score": 12.842582461623854,
+   "p_top20": 1.0,
+   "rank_p10": 10,
+   "rank_p90": 15
+  },
+  {
+   "slot": 12,
+   "player_id": 19045,
+   "nick": "latto",
+   "team": "Legacy",
+   "expected_points": 2.4089,
+   "base_rank": 12,
+   "base_score": 12.459032022129279,
+   "p_top20": 0.9998,
+   "rank_p10": 10,
+   "rank_p90": 16
+  },
+  {
+   "slot": 13,
+   "player_id": 21243,
+   "nick": "Wicadia",
+   "team": "Aurora",
+   "expected_points": 2.2675,
+   "base_rank": 13,
+   "base_score": 11.841098009801609,
+   "p_top20": 0.9996999999999998,
+   "rank_p10": 11,
+   "rank_p90": 17
+  },
+  {
+   "slot": 14,
+   "player_id": 20447,
+   "nick": "HeavyGod",
+   "team": "G2",
+   "expected_points": 2.2329,
+   "base_rank": 14,
+   "base_score": 11.629227892581353,
+   "p_top20": 0.9986999999999999,
+   "rank_p10": 11,
+   "rank_p90": 17
+  },
+  {
+   "slot": 15,
+   "player_id": 3741,
+   "nick": "NiKo",
+   "team": "Falcons",
+   "expected_points": 2.4154999999999998,
+   "base_rank": 15,
+   "base_score": 11.584049155144173,
+   "p_top20": 0.9986999999999999,
+   "rank_p10": 11,
+   "rank_p90": 17
+  },
+  {
+   "slot": 16,
+   "player_id": 22673,
+   "nick": "makazze",
+   "team": "Natus Vincere",
+   "expected_points": 2.2948,
+   "base_rank": 16,
+   "base_score": 11.455969183082178,
+   "p_top20": 0.9987999999999999,
+   "rank_p10": 11,
+   "rank_p90": 17
+  },
+  {
+   "slot": 17,
+   "player_id": 18221,
+   "nick": "Spinx",
+   "team": "MOUZ",
+   "expected_points": 2.3503,
+   "base_rank": 17,
+   "base_score": 11.075411966547318,
+   "p_top20": 0.9976,
+   "rank_p10": 12,
+   "rank_p90": 18
+  },
+  {
+   "slot": 18,
+   "player_id": 20312,
+   "nick": "xertioN",
+   "team": "MOUZ",
+   "expected_points": 3.3368000000000007,
+   "base_rank": 18,
+   "base_score": 9.322970204540155,
+   "p_top20": 0.9448000000000001,
+   "rank_p10": 16,
+   "rank_p90": 20
+  },
+  {
+   "slot": 19,
+   "player_id": 13915,
+   "nick": "YEKINDAR",
+   "team": "FURIA",
+   "expected_points": 2.5252999999999997,
+   "base_rank": 19,
+   "base_score": 7.91304972244698,
+   "p_top20": 0.6823,
+   "rank_p10": 18,
+   "rank_p90": 22
+  },
+  {
+   "slot": 20,
+   "player_id": 21667,
+   "nick": "Magnojez",
+   "team": "BETBOOM",
+   "expected_points": 2.0896,
+   "base_rank": 20,
+   "base_score": 7.520462803411135,
+   "p_top20": 0.5719,
+   "rank_p10": 18,
+   "rank_p90": 23
+  }
+ ],
+ "raw_order": [
+  {
+   "slot": 1,
+   "player_id": 11893,
+   "nick": "ZywOo",
+   "expected_points_at_slot": 5.0
+  },
+  {
+   "slot": 2,
+   "player_id": 21167,
+   "nick": "donk",
+   "expected_points_at_slot": 4.9558
+  },
+  {
+   "slot": 3,
+   "player_id": 19230,
+   "nick": "m0NESY",
+   "expected_points_at_slot": 4.718800000000001
+  },
+  {
+   "slot": 4,
+   "player_id": 15631,
+   "nick": "KSCERATO",
+   "expected_points_at_slot": 4.3542
+  },
+  {
+   "slot": 5,
+   "player_id": 24144,
+   "nick": "molodoy",
+   "expected_points_at_slot": 4.3308
+  },
+  {
+   "slot": 6,
+   "player_id": 11816,
+   "nick": "ropz",
+   "expected_points_at_slot": 4.6488
+  },
+  {
+   "slot": 7,
+   "player_id": 16693,
+   "nick": "flameZ",
+   "expected_points_at_slot": 4.594899999999999
+  },
+  {
+   "slot": 8,
+   "player_id": 20127,
+   "nick": "w0nderful",
+   "expected_points_at_slot": 4.5666
+  },
+  {
+   "slot": 9,
+   "player_id": 16920,
+   "nick": "sh1ro",
+   "expected_points_at_slot": 4.222999999999999
+  },
+  {
+   "slot": 10,
+   "player_id": 18987,
+   "nick": "b1t",
+   "expected_points_at_slot": 2.8759000000000006
+  },
+  {
+   "slot": 11,
+   "player_id": 24177,
+   "nick": "kyousuke",
+   "expected_points_at_slot": 2.6627
+  },
+  {
+   "slot": 12,
+   "player_id": 19045,
+   "nick": "latto",
+   "expected_points_at_slot": 2.4089
+  },
+  {
+   "slot": 13,
+   "player_id": 21243,
+   "nick": "Wicadia",
+   "expected_points_at_slot": 2.2675
+  },
+  {
+   "slot": 14,
+   "player_id": 20447,
+   "nick": "HeavyGod",
+   "expected_points_at_slot": 2.2329
+  },
+  {
+   "slot": 15,
+   "player_id": 3741,
+   "nick": "NiKo",
+   "expected_points_at_slot": 2.4154999999999998
+  },
+  {
+   "slot": 16,
+   "player_id": 22673,
+   "nick": "makazze",
+   "expected_points_at_slot": 2.2948
+  },
+  {
+   "slot": 17,
+   "player_id": 18221,
+   "nick": "Spinx",
+   "expected_points_at_slot": 2.3503
+  },
+  {
+   "slot": 18,
+   "player_id": 20312,
+   "nick": "xertioN",
+   "expected_points_at_slot": 3.3368000000000007
+  },
+  {
+   "slot": 19,
+   "player_id": 13915,
+   "nick": "YEKINDAR",
+   "expected_points_at_slot": 2.5252999999999997
+  },
+  {
+   "slot": 20,
+   "player_id": 21667,
+   "nick": "Magnojez",
+   "expected_points_at_slot": 2.0896
+  }
+ ],
+ "moved": [],
+ "bubble": [
+  {
+   "nick": "dem0n",
+   "player_id": 20584,
+   "team": "FUT",
+   "base_rank": 21,
+   "base_score": 6.781013931430552,
+   "p_top20": 0.31399999999999995,
+   "rank_p10": 19,
+   "rank_p90": 25
+  },
+  {
+   "nick": "tN1R",
+   "player_id": 19808,
+   "team": "Spirit",
+   "base_rank": 22,
+   "base_score": 6.736563258020842,
+   "p_top20": 0.30110000000000003,
+   "rank_p10": 19,
+   "rank_p90": 25
+  },
+  {
+   "nick": "xfl0ud",
+   "player_id": 19187,
+   "team": "FUT/HEROIC",
+   "base_rank": 23,
+   "base_score": 5.9110245656697495,
+   "p_top20": 0.1179,
+   "rank_p10": 20,
+   "rank_p90": 28
+  },
+  {
+   "nick": "dumau",
+   "player_id": 15698,
+   "team": "Legacy",
+   "base_rank": 24,
+   "base_score": 4.930408628693941,
+   "p_top20": 0.0279,
+   "rank_p10": 22,
+   "rank_p90": 32
+  },
+  {
+   "nick": "torzsi",
+   "player_id": 18072,
+   "team": "MOUZ",
+   "base_rank": 25,
+   "base_score": 4.820588432575416,
+   "p_top20": 0.0218,
+   "rank_p10": 22,
+   "rank_p90": 33
+  },
+  {
+   "nick": "PR",
+   "player_id": 22279,
+   "team": "MOUZ/GamerLegion",
+   "base_rank": 26,
+   "base_score": 4.460659087269395,
+   "p_top20": 0.0123,
+   "rank_p10": 23,
+   "rank_p90": 35
+  },
+  {
+   "nick": "910",
+   "player_id": 21809,
+   "team": "The MongolZ",
+   "base_rank": 27,
+   "base_score": 4.141164363427193,
+   "p_top20": 0.0050999999999999995,
+   "rank_p10": 24,
+   "rank_p90": 37
+  },
+  {
+   "nick": "luchov",
+   "player_id": 20394,
+   "team": "9z",
+   "base_rank": 28,
+   "base_score": 3.6493285473764803,
+   "p_top20": 0.0021,
+   "rank_p10": 25,
+   "rank_p90": 40
+  }
+ ],
+ "checks": {
+  "max_row_sum_P": 1.0,
+  "min_col_sum_P": 0.9999999999999999,
+  "max_col_sum_P": 1.0,
+  "distinct_players_in_assignment": 20
+ }
+}

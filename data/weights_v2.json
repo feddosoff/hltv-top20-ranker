@@ -1,0 +1,1243 @@
+{
+ "version": "v2",
+ "train_years": [
+  2024,
+  2025
+ ],
+ "features": [
+  "po",
+  "big",
+  "lan",
+  "maj",
+  "top5",
+  "clutch",
+  "volume",
+  "low_sample",
+  "se_mvp",
+  "eb_mvp",
+  "m_mvp",
+  "se_evp",
+  "eb_evp",
+  "m_evp",
+  "vp_w",
+  "major_titles",
+  "elite_titles",
+  "bad_pen"
+ ],
+ "weights": {
+  "po": 1.5594357968346697,
+  "big": 1.5594357968346697,
+  "lan": 1.2977947153690876,
+  "maj": 0.8960511349025461,
+  "top5": 1.2772408455076394,
+  "clutch": 0.9275553121083664,
+  "volume": 0.4572322327716825,
+  "low_sample": 1.8929926173946585,
+  "se_mvp": 4.6799712467400445,
+  "eb_mvp": 3.28572494564884,
+  "m_mvp": 1.169255464681435,
+  "se_evp": 2.5504063581884546,
+  "eb_evp": 2.0801060217630263,
+  "m_evp": 0.35046085817808814,
+  "vp_w": 0.47828085825170974,
+  "major_titles": 0.5303057861661835,
+  "elite_titles": 0.4746947391271477,
+  "bad_pen": 1.2515339941764647
+ },
+ "weights_loyo": {
+  "2024": {
+   "po": 2.0888589810984644,
+   "big": 2.0888589810984644,
+   "lan": 1.352096058461149,
+   "maj": 0.9250783717300332,
+   "top5": 1.4227573104687539,
+   "clutch": 0.9056870069800494,
+   "volume": 0.4871350078688164,
+   "low_sample": 2.0256839928841126,
+   "se_mvp": 5.000003792249288,
+   "eb_mvp": 3.3531826105138234,
+   "m_mvp": 1.0014510106068897,
+   "se_evp": 2.434051014548156,
+   "eb_evp": 2.212773649589233,
+   "m_evp": 0.5009627346433986,
+   "vp_w": 0.4670409937593232,
+   "major_titles": 0.6357838390273368,
+   "elite_titles": 0.47446896054919446,
+   "bad_pen": 1.2060552656606693
+  },
+  "2025": {
+   "po": 1.1630747134617494,
+   "big": 1.1630747134617494,
+   "lan": 1.1630747134617494,
+   "maj": 0.8499730631860013,
+   "top5": 0.9813675167111097,
+   "clutch": 0.9482493438156364,
+   "volume": 0.4275947761832278,
+   "low_sample": 1.775594082167957,
+   "se_mvp": 4.517992158015397,
+   "eb_mvp": 3.0817219627410624,
+   "m_mvp": 1.3184207695285093,
+   "se_evp": 2.801565420673693,
+   "eb_evp": 1.9905224630227802,
+   "m_evp": 0.2722161677491301,
+   "vp_w": 0.4949571971247351,
+   "major_titles": 0.49633484298216146,
+   "elite_titles": 0.5138880254305901,
+   "bad_pen": 1.388194882646656
+  }
+ },
+ "w0": {
+  "po": 3.0,
+  "big": 3.0,
+  "lan": 1.5,
+  "maj": 1.5,
+  "top5": 1.0,
+  "clutch": 1.0,
+  "volume": 0.5,
+  "low_sample": 2.0,
+  "se_mvp": 5.0,
+  "eb_mvp": 3.2,
+  "m_mvp": 1.2,
+  "se_evp": 2.2,
+  "eb_evp": 1.5,
+  "m_evp": 0.45,
+  "vp_w": 0.5,
+  "major_titles": 0.8,
+  "elite_titles": 0.4,
+  "bad_pen": 1.5
+ },
+ "bounds": {
+  "po": [
+   0.30000000000000004,
+   12.0
+  ],
+  "big": [
+   0.30000000000000004,
+   12.0
+  ],
+  "lan": [
+   0.15000000000000002,
+   6.0
+  ],
+  "maj": [
+   0.15000000000000002,
+   6.0
+  ],
+  "top5": [
+   0.1,
+   4.0
+  ],
+  "clutch": [
+   0.1,
+   4.0
+  ],
+  "volume": [
+   0.05,
+   2.0
+  ],
+  "low_sample": [
+   0.0,
+   8.0
+  ],
+  "se_mvp": [
+   0.5,
+   20.0
+  ],
+  "eb_mvp": [
+   0.32000000000000006,
+   12.8
+  ],
+  "m_mvp": [
+   0.12,
+   4.8
+  ],
+  "se_evp": [
+   0.22000000000000003,
+   8.8
+  ],
+  "eb_evp": [
+   0.15000000000000002,
+   6.0
+  ],
+  "m_evp": [
+   0.045000000000000005,
+   1.8
+  ],
+  "vp_w": [
+   0.0,
+   1.5
+  ],
+  "major_titles": [
+   0.0,
+   1.5
+  ],
+  "elite_titles": [
+   0.0,
+   0.8
+  ],
+  "bad_pen": [
+   0.0,
+   5.0
+  ]
+ },
+ "hyperparams": {
+  "major_mult": 1.15,
+  "big_rel_elite": 0.75,
+  "evp_decay_alpha": 0.15,
+  "vp_tier_mult": {
+   "major": 1.15,
+   "super_elite": 1.0,
+   "elite": 0.7,
+   "big": 0.45,
+   "medium": 0.2
+  },
+  "low_sample_ratio": 0.6,
+  "low_sample_power": 1.5
+ },
+ "lam": 0.3,
+ "selection": "LOYO mean of contest_points + 20*kendall_tau",
+ "lam_grid": [
+  {
+   "lam": 0.03,
+   "score": 71.21052631578948,
+   "loyo": {
+    "2024": {
+     "contest_points": 54,
+     "exact_hits": 6,
+     "near_hits": 8,
+     "top20_overlap": 19,
+     "spearman": 0.9473684210526315,
+     "kendall_tau": 0.8210526315789474
+    },
+    "2025": {
+     "contest_points": 56,
+     "exact_hits": 7,
+     "near_hits": 7,
+     "top20_overlap": 19,
+     "spearman": 0.9383458646616539,
+     "kendall_tau": 0.7999999999999999
+    }
+   }
+  },
+  {
+   "lam": 0.1,
+   "score": 71.92105263157895,
+   "loyo": {
+    "2024": {
+     "contest_points": 54,
+     "exact_hits": 6,
+     "near_hits": 8,
+     "top20_overlap": 19,
+     "spearman": 0.9428571428571428,
+     "kendall_tau": 0.8210526315789474
+    },
+    "2025": {
+     "contest_points": 57,
+     "exact_hits": 6,
+     "near_hits": 9,
+     "top20_overlap": 19,
+     "spearman": 0.9458646616541352,
+     "kendall_tau": 0.8210526315789474
+    }
+   }
+  },
+  {
+   "lam": 0.3,
+   "score": 81.05263157894737,
+   "loyo": {
+    "2024": {
+     "contest_points": 62,
+     "exact_hits": 7,
+     "near_hits": 9,
+     "top20_overlap": 19,
+     "spearman": 0.9488721804511278,
+     "kendall_tau": 0.8526315789473685
+    },
+    "2025": {
+     "contest_points": 66,
+     "exact_hits": 9,
+     "near_hits": 7,
+     "top20_overlap": 19,
+     "spearman": 0.956390977443609,
+     "kendall_tau": 0.8526315789473685
+    }
+   }
+  },
+  {
+   "lam": 1.0,
+   "score": 71.0263157894737,
+   "loyo": {
+    "2024": {
+     "contest_points": 49,
+     "exact_hits": 5,
+     "near_hits": 8,
+     "top20_overlap": 19,
+     "spearman": 0.9233082706766916,
+     "kendall_tau": 0.7894736842105264
+    },
+    "2025": {
+     "contest_points": 60,
+     "exact_hits": 9,
+     "near_hits": 5,
+     "top20_overlap": 18,
+     "spearman": 0.9578947368421054,
+     "kendall_tau": 0.8631578947368421
+    }
+   }
+  },
+  {
+   "lam": 3.0,
+   "score": 69.42105263157896,
+   "loyo": {
+    "2024": {
+     "contest_points": 49,
+     "exact_hits": 5,
+     "near_hits": 8,
+     "top20_overlap": 19,
+     "spearman": 0.9142857142857143,
+     "kendall_tau": 0.7789473684210527
+    },
+    "2025": {
+     "contest_points": 57,
+     "exact_hits": 9,
+     "near_hits": 4,
+     "top20_overlap": 18,
+     "spearman": 0.956390977443609,
+     "kendall_tau": 0.8631578947368421
+    }
+   }
+  }
+ ],
+ "metrics": {
+  "oos_2024": {
+   "contest_points": 62,
+   "exact_hits": 7,
+   "near_hits": 9,
+   "top20_overlap": 19,
+   "spearman": 0.9488721804511278,
+   "kendall_tau": 0.8526315789473685
+  },
+  "in_sample_joint_2024": {
+   "contest_points": 61,
+   "exact_hits": 8,
+   "near_hits": 7,
+   "top20_overlap": 19,
+   "spearman": 0.9398496240601503,
+   "kendall_tau": 0.8210526315789474
+  },
+  "uncalibrated_w0_2024": {
+   "contest_points": 46,
+   "exact_hits": 5,
+   "near_hits": 7,
+   "top20_overlap": 19,
+   "spearman": 0.9127819548872179,
+   "kendall_tau": 0.768421052631579
+  },
+  "oos_2025": {
+   "contest_points": 66,
+   "exact_hits": 9,
+   "near_hits": 7,
+   "top20_overlap": 19,
+   "spearman": 0.956390977443609,
+   "kendall_tau": 0.8526315789473685
+  },
+  "in_sample_joint_2025": {
+   "contest_points": 60,
+   "exact_hits": 9,
+   "near_hits": 5,
+   "top20_overlap": 19,
+   "spearman": 0.9654135338345864,
+   "kendall_tau": 0.8947368421052632
+  },
+  "uncalibrated_w0_2025": {
+   "contest_points": 52,
+   "exact_hits": 5,
+   "near_hits": 9,
+   "top20_overlap": 18,
+   "spearman": 0.9488721804511278,
+   "kendall_tau": 0.8421052631578948
+  }
+ },
+ "backtest_by_year": {
+  "2024": [
+   {
+    "player_id": 21167,
+    "nick": "donk",
+    "actual_rank": 1,
+    "predicted_rank_joint": 1,
+    "points_joint": 5,
+    "predicted_rank_oos": 1,
+    "points_oos": 5,
+    "score_joint": 36.27489133409693
+   },
+   {
+    "player_id": 19230,
+    "nick": "m0NESY",
+    "actual_rank": 2,
+    "predicted_rank_joint": 2,
+    "points_joint": 5,
+    "predicted_rank_oos": 2,
+    "points_oos": 5,
+    "score_joint": 35.02186185490563
+   },
+   {
+    "player_id": 11893,
+    "nick": "ZywOo",
+    "actual_rank": 3,
+    "predicted_rank_joint": 3,
+    "points_joint": 5,
+    "predicted_rank_oos": 3,
+    "points_oos": 5,
+    "score_joint": 34.013284474421255
+   },
+   {
+    "player_id": 3741,
+    "nick": "NiKo",
+    "actual_rank": 4,
+    "predicted_rank_joint": 4,
+    "points_joint": 5,
+    "predicted_rank_oos": 4,
+    "points_oos": 5,
+    "score_joint": 22.39394715862606
+   },
+   {
+    "player_id": 19206,
+    "nick": "jL",
+    "actual_rank": 5,
+    "predicted_rank_joint": 5,
+    "points_joint": 5,
+    "predicted_rank_oos": 5,
+    "points_oos": 5,
+    "score_joint": 22.101351378479652
+   },
+   {
+    "player_id": 16920,
+    "nick": "sh1ro",
+    "actual_rank": 6,
+    "predicted_rank_joint": 6,
+    "points_joint": 5,
+    "predicted_rank_oos": 6,
+    "points_oos": 5,
+    "score_joint": 17.38006239412065
+   },
+   {
+    "player_id": 16693,
+    "nick": "flameZ",
+    "actual_rank": 7,
+    "predicted_rank_joint": 11,
+    "points_joint": 0,
+    "predicted_rank_oos": 10,
+    "points_oos": 0,
+    "score_joint": 11.347739032102183
+   },
+   {
+    "player_id": 18053,
+    "nick": "broky",
+    "actual_rank": 8,
+    "predicted_rank_joint": 8,
+    "points_joint": 5,
+    "predicted_rank_oos": 8,
+    "points_oos": 5,
+    "score_joint": 12.792126025181382
+   },
+   {
+    "player_id": 18987,
+    "nick": "b1t",
+    "actual_rank": 9,
+    "predicted_rank_joint": 7,
+    "points_joint": 3,
+    "predicted_rank_oos": 7,
+    "points_oos": 3,
+    "score_joint": 13.910077575828296
+   },
+   {
+    "player_id": 9960,
+    "nick": "frozen",
+    "actual_rank": 10,
+    "predicted_rank_joint": 10,
+    "points_joint": 5,
+    "predicted_rank_oos": 11,
+    "points_oos": 3,
+    "score_joint": 11.574944280667774
+   },
+   {
+    "player_id": 20127,
+    "nick": "w0nderful",
+    "actual_rank": 11,
+    "predicted_rank_joint": 9,
+    "points_joint": 3,
+    "predicted_rank_oos": 9,
+    "points_oos": 3,
+    "score_joint": 12.449266677399123
+   },
+   {
+    "player_id": 11617,
+    "nick": "malbsMd",
+    "actual_rank": 12,
+    "predicted_rank_joint": 13,
+    "points_joint": 3,
+    "predicted_rank_oos": 13,
+    "points_oos": 3,
+    "score_joint": 9.205669710494233
+   },
+   {
+    "player_id": 18221,
+    "nick": "Spinx",
+    "actual_rank": 13,
+    "predicted_rank_joint": 14,
+    "points_joint": 3,
+    "predicted_rank_oos": 14,
+    "points_oos": 3,
+    "score_joint": 8.45157091357067
+   },
+   {
+    "player_id": 20312,
+    "nick": "xertioN",
+    "actual_rank": 14,
+    "predicted_rank_joint": 18,
+    "points_joint": 0,
+    "predicted_rank_oos": 16,
+    "points_oos": 3,
+    "score_joint": 7.102568375526107
+   },
+   {
+    "player_id": 7938,
+    "nick": "XANTARES",
+    "actual_rank": 15,
+    "predicted_rank_joint": 16,
+    "points_joint": 3,
+    "predicted_rank_oos": 17,
+    "points_oos": 3,
+    "score_joint": 7.372595215183692
+   },
+   {
+    "player_id": 14759,
+    "nick": "iM",
+    "actual_rank": 16,
+    "predicted_rank_joint": 17,
+    "points_joint": 3,
+    "predicted_rank_oos": 18,
+    "points_oos": 3,
+    "score_joint": 7.15344356775098
+   },
+   {
+    "player_id": 18850,
+    "nick": "Jimpphat",
+    "actual_rank": 17,
+    "predicted_rank_joint": 12,
+    "points_joint": 0,
+    "predicted_rank_oos": 12,
+    "points_oos": 0,
+    "score_joint": 9.92714258591904
+   },
+   {
+    "player_id": 11816,
+    "nick": "ropz",
+    "actual_rank": 18,
+    "predicted_rank_joint": 15,
+    "points_joint": 0,
+    "predicted_rank_oos": 15,
+    "points_oos": 0,
+    "score_joint": 8.348114967948408
+   },
+   {
+    "player_id": 8738,
+    "nick": "EliGE",
+    "actual_rank": 19,
+    "predicted_rank_joint": 23,
+    "points_joint": 0,
+    "predicted_rank_oos": 23,
+    "points_oos": 0,
+    "score_joint": 4.188435364023538
+   },
+   {
+    "player_id": 18072,
+    "nick": "torzsi",
+    "actual_rank": 20,
+    "predicted_rank_joint": 19,
+    "points_joint": 3,
+    "predicted_rank_oos": 19,
+    "points_oos": 3,
+    "score_joint": 6.311825970443121
+   }
+  ],
+  "2025": [
+   {
+    "player_id": 11893,
+    "nick": "ZywOo",
+    "actual_rank": 1,
+    "predicted_rank_joint": 1,
+    "points_joint": 5,
+    "predicted_rank_oos": 1,
+    "points_oos": 5,
+    "score_joint": 58.73269556320396
+   },
+   {
+    "player_id": 21167,
+    "nick": "donk",
+    "actual_rank": 2,
+    "predicted_rank_joint": 2,
+    "points_joint": 5,
+    "predicted_rank_oos": 2,
+    "points_oos": 5,
+    "score_joint": 46.19678243425751
+   },
+   {
+    "player_id": 11816,
+    "nick": "ropz",
+    "actual_rank": 3,
+    "predicted_rank_joint": 3,
+    "points_joint": 5,
+    "predicted_rank_oos": 3,
+    "points_oos": 5,
+    "score_joint": 27.950829546923515
+   },
+   {
+    "player_id": 19230,
+    "nick": "m0NESY",
+    "actual_rank": 4,
+    "predicted_rank_joint": 4,
+    "points_joint": 5,
+    "predicted_rank_oos": 4,
+    "points_oos": 5,
+    "score_joint": 24.419010416610696
+   },
+   {
+    "player_id": 16920,
+    "nick": "sh1ro",
+    "actual_rank": 5,
+    "predicted_rank_joint": 5,
+    "points_joint": 5,
+    "predicted_rank_oos": 5,
+    "points_oos": 5,
+    "score_joint": 18.079968339093988
+   },
+   {
+    "player_id": 24144,
+    "nick": "molodoy",
+    "actual_rank": 6,
+    "predicted_rank_joint": 7,
+    "points_joint": 3,
+    "predicted_rank_oos": 7,
+    "points_oos": 3,
+    "score_joint": 14.904569126994383
+   },
+   {
+    "player_id": 16693,
+    "nick": "flameZ",
+    "actual_rank": 7,
+    "predicted_rank_joint": 6,
+    "points_joint": 3,
+    "predicted_rank_oos": 6,
+    "points_oos": 3,
+    "score_joint": 15.435749324283604
+   },
+   {
+    "player_id": 9960,
+    "nick": "frozen",
+    "actual_rank": 8,
+    "predicted_rank_joint": 8,
+    "points_joint": 5,
+    "predicted_rank_oos": 8,
+    "points_oos": 5,
+    "score_joint": 14.57760421413378
+   },
+   {
+    "player_id": 15631,
+    "nick": "KSCERATO",
+    "actual_rank": 9,
+    "predicted_rank_joint": 9,
+    "points_joint": 5,
+    "predicted_rank_oos": 9,
+    "points_oos": 5,
+    "score_joint": 14.455382321992154
+   },
+   {
+    "player_id": 18221,
+    "nick": "Spinx",
+    "actual_rank": 10,
+    "predicted_rank_joint": 11,
+    "points_joint": 3,
+    "predicted_rank_oos": 11,
+    "points_oos": 3,
+    "score_joint": 12.507825570420849
+   },
+   {
+    "player_id": 10394,
+    "nick": "Twistzz",
+    "actual_rank": 11,
+    "predicted_rank_joint": 12,
+    "points_joint": 3,
+    "predicted_rank_oos": 13,
+    "points_oos": 3,
+    "score_joint": 12.36059114125821
+   },
+   {
+    "player_id": 18462,
+    "nick": "mezii",
+    "actual_rank": 12,
+    "predicted_rank_joint": 10,
+    "points_joint": 3,
+    "predicted_rank_oos": 10,
+    "points_oos": 3,
+    "score_joint": 13.222642470572346
+   },
+   {
+    "player_id": 20903,
+    "nick": "Senzu",
+    "actual_rank": 13,
+    "predicted_rank_joint": 13,
+    "points_joint": 5,
+    "predicted_rank_oos": 12,
+    "points_oos": 3,
+    "score_joint": 12.321956911774677
+   },
+   {
+    "player_id": 7938,
+    "nick": "XANTARES",
+    "actual_rank": 14,
+    "predicted_rank_joint": 14,
+    "points_joint": 5,
+    "predicted_rank_oos": 14,
+    "points_oos": 5,
+    "score_joint": 11.372089917033465
+   },
+   {
+    "player_id": 13915,
+    "nick": "YEKINDAR",
+    "actual_rank": 15,
+    "predicted_rank_joint": 18,
+    "points_joint": 0,
+    "predicted_rank_oos": 20,
+    "points_oos": 0,
+    "score_joint": 8.84665585684115
+   },
+   {
+    "player_id": 20312,
+    "nick": "xertioN",
+    "actual_rank": 16,
+    "predicted_rank_joint": 19,
+    "points_joint": 0,
+    "predicted_rank_oos": 18,
+    "points_oos": 3,
+    "score_joint": 8.71149267752151
+   },
+   {
+    "player_id": 18072,
+    "nick": "torzsi",
+    "actual_rank": 17,
+    "predicted_rank_joint": 20,
+    "points_joint": 0,
+    "predicted_rank_oos": 17,
+    "points_oos": 5,
+    "score_joint": 8.47520787613604
+   },
+   {
+    "player_id": 3741,
+    "nick": "NiKo",
+    "actual_rank": 18,
+    "predicted_rank_joint": 15,
+    "points_joint": 0,
+    "predicted_rank_oos": 15,
+    "points_oos": 0,
+    "score_joint": 10.953281263844561
+   },
+   {
+    "player_id": 14759,
+    "nick": "iM",
+    "actual_rank": 19,
+    "predicted_rank_joint": 22,
+    "points_joint": 0,
+    "predicted_rank_oos": 22,
+    "points_oos": 0,
+    "score_joint": 7.363827433934564
+   },
+   {
+    "player_id": 18987,
+    "nick": "b1t",
+    "actual_rank": 20,
+    "predicted_rank_joint": 17,
+    "points_joint": 0,
+    "predicted_rank_oos": 16,
+    "points_oos": 0,
+    "score_joint": 8.901343106228786
+   }
+  ]
+ },
+ "pool_sizes": {
+  "2024": 143,
+  "2025": 151
+ },
+ "ref_big_maps": {
+  "2024": 117.0,
+  "2025": 163.0
+ },
+ "sigma": {
+  "sigma": 1.2,
+  "observed_oos_mean_abs_dev": {
+   "2024": 1.45,
+   "2025": 1.25,
+   "avg": 1.35
+  },
+  "simulated_mean_abs_dev_at_sigma": {
+   "2024": 1.20055,
+   "2025": 1.51573,
+   "avg": 1.3581400000000001
+  },
+  "rank_cap": 30,
+  "n_sim": 10000,
+  "seed": 2026,
+  "grid": [
+   {
+    "sigma": 0.1,
+    "sim_by_year": {
+     "2024": 0.498385,
+     "2025": 0.576425
+    },
+    "sim_avg": 0.537405,
+    "abs_gap": 0.8125950000000001
+   },
+   {
+    "sigma": 0.2,
+    "sim_by_year": {
+     "2024": 0.519075,
+     "2025": 0.62041
+    },
+    "sim_avg": 0.5697425,
+    "abs_gap": 0.7802575
+   },
+   {
+    "sigma": 0.3,
+    "sim_by_year": {
+     "2024": 0.553305,
+     "2025": 0.68156
+    },
+    "sim_avg": 0.6174325,
+    "abs_gap": 0.7325675
+   },
+   {
+    "sigma": 0.4,
+    "sim_by_year": {
+     "2024": 0.602625,
+     "2025": 0.7545
+    },
+    "sim_avg": 0.6785625,
+    "abs_gap": 0.6714375000000001
+   },
+   {
+    "sigma": 0.5,
+    "sim_by_year": {
+     "2024": 0.66183,
+     "2025": 0.836505
+    },
+    "sim_avg": 0.7491675,
+    "abs_gap": 0.6008325000000001
+   },
+   {
+    "sigma": 0.6,
+    "sim_by_year": {
+     "2024": 0.726805,
+     "2025": 0.9227
+    },
+    "sim_avg": 0.8247525,
+    "abs_gap": 0.5252475000000001
+   },
+   {
+    "sigma": 0.7,
+    "sim_by_year": {
+     "2024": 0.798035,
+     "2025": 1.012855
+    },
+    "sim_avg": 0.905445,
+    "abs_gap": 0.44455500000000003
+   },
+   {
+    "sigma": 0.8,
+    "sim_by_year": {
+     "2024": 0.873875,
+     "2025": 1.10904
+    },
+    "sim_avg": 0.9914575,
+    "abs_gap": 0.3585425000000001
+   },
+   {
+    "sigma": 0.9,
+    "sim_by_year": {
+     "2024": 0.954025,
+     "2025": 1.207605
+    },
+    "sim_avg": 1.080815,
+    "abs_gap": 0.269185
+   },
+   {
+    "sigma": 1.0,
+    "sim_by_year": {
+     "2024": 1.034165,
+     "2025": 1.306565
+    },
+    "sim_avg": 1.1703649999999999,
+    "abs_gap": 0.1796350000000002
+   },
+   {
+    "sigma": 1.1,
+    "sim_by_year": {
+     "2024": 1.11629,
+     "2025": 1.410665
+    },
+    "sim_avg": 1.2634775,
+    "abs_gap": 0.08652250000000006
+   },
+   {
+    "sigma": 1.2,
+    "sim_by_year": {
+     "2024": 1.20055,
+     "2025": 1.51573
+    },
+    "sim_avg": 1.3581400000000001,
+    "abs_gap": 0.008140000000000036
+   },
+   {
+    "sigma": 1.3,
+    "sim_by_year": {
+     "2024": 1.28636,
+     "2025": 1.62253
+    },
+    "sim_avg": 1.454445,
+    "abs_gap": 0.1044449999999999
+   },
+   {
+    "sigma": 1.4,
+    "sim_by_year": {
+     "2024": 1.3738,
+     "2025": 1.730415
+    },
+    "sim_avg": 1.5521075,
+    "abs_gap": 0.20210749999999988
+   },
+   {
+    "sigma": 1.5,
+    "sim_by_year": {
+     "2024": 1.464115,
+     "2025": 1.841365
+    },
+    "sim_avg": 1.65274,
+    "abs_gap": 0.30274
+   },
+   {
+    "sigma": 1.6,
+    "sim_by_year": {
+     "2024": 1.55483,
+     "2025": 1.951865
+    },
+    "sim_avg": 1.7533474999999998,
+    "abs_gap": 0.40334749999999975
+   },
+   {
+    "sigma": 1.7,
+    "sim_by_year": {
+     "2024": 1.647465,
+     "2025": 2.06398
+    },
+    "sim_avg": 1.8557225,
+    "abs_gap": 0.5057224999999999
+   },
+   {
+    "sigma": 1.8,
+    "sim_by_year": {
+     "2024": 1.74155,
+     "2025": 2.176975
+    },
+    "sim_avg": 1.9592625,
+    "abs_gap": 0.6092624999999998
+   },
+   {
+    "sigma": 1.9,
+    "sim_by_year": {
+     "2024": 1.83775,
+     "2025": 2.28944
+    },
+    "sim_avg": 2.063595,
+    "abs_gap": 0.7135949999999998
+   },
+   {
+    "sigma": 2.0,
+    "sim_by_year": {
+     "2024": 1.93273,
+     "2025": 2.402985
+    },
+    "sim_avg": 2.1678575,
+    "abs_gap": 0.8178575000000001
+   },
+   {
+    "sigma": 2.1,
+    "sim_by_year": {
+     "2024": 2.0287,
+     "2025": 2.516385
+    },
+    "sim_avg": 2.2725425,
+    "abs_gap": 0.9225425
+   },
+   {
+    "sigma": 2.2,
+    "sim_by_year": {
+     "2024": 2.12607,
+     "2025": 2.63099
+    },
+    "sim_avg": 2.37853,
+    "abs_gap": 1.02853
+   },
+   {
+    "sigma": 2.3,
+    "sim_by_year": {
+     "2024": 2.224695,
+     "2025": 2.745595
+    },
+    "sim_avg": 2.485145,
+    "abs_gap": 1.135145
+   },
+   {
+    "sigma": 2.4,
+    "sim_by_year": {
+     "2024": 2.32668,
+     "2025": 2.860835
+    },
+    "sim_avg": 2.5937574999999997,
+    "abs_gap": 1.2437574999999996
+   },
+   {
+    "sigma": 2.5,
+    "sim_by_year": {
+     "2024": 2.427615,
+     "2025": 2.97682
+    },
+    "sim_avg": 2.7022174999999997,
+    "abs_gap": 1.3522174999999996
+   },
+   {
+    "sigma": 2.6,
+    "sim_by_year": {
+     "2024": 2.53188,
+     "2025": 3.09342
+    },
+    "sim_avg": 2.81265,
+    "abs_gap": 1.46265
+   },
+   {
+    "sigma": 2.7,
+    "sim_by_year": {
+     "2024": 2.63391,
+     "2025": 3.209955
+    },
+    "sim_avg": 2.9219325,
+    "abs_gap": 1.5719325
+   },
+   {
+    "sigma": 2.8,
+    "sim_by_year": {
+     "2024": 2.73655,
+     "2025": 3.32698
+    },
+    "sim_avg": 3.031765,
+    "abs_gap": 1.681765
+   },
+   {
+    "sigma": 2.9,
+    "sim_by_year": {
+     "2024": 2.83952,
+     "2025": 3.44282
+    },
+    "sim_avg": 3.14117,
+    "abs_gap": 1.7911699999999997
+   },
+   {
+    "sigma": 3.0,
+    "sim_by_year": {
+     "2024": 2.943125,
+     "2025": 3.560885
+    },
+    "sim_avg": 3.252005,
+    "abs_gap": 1.902005
+   },
+   {
+    "sigma": 3.1,
+    "sim_by_year": {
+     "2024": 3.048595,
+     "2025": 3.67859
+    },
+    "sim_avg": 3.3635925,
+    "abs_gap": 2.0135925
+   },
+   {
+    "sigma": 3.2,
+    "sim_by_year": {
+     "2024": 3.153945,
+     "2025": 3.79595
+    },
+    "sim_avg": 3.4749475,
+    "abs_gap": 2.1249474999999998
+   },
+   {
+    "sigma": 3.3,
+    "sim_by_year": {
+     "2024": 3.26029,
+     "2025": 3.91535
+    },
+    "sim_avg": 3.58782,
+    "abs_gap": 2.2378199999999997
+   },
+   {
+    "sigma": 3.4,
+    "sim_by_year": {
+     "2024": 3.36636,
+     "2025": 4.03413
+    },
+    "sim_avg": 3.700245,
+    "abs_gap": 2.3502449999999997
+   },
+   {
+    "sigma": 3.5,
+    "sim_by_year": {
+     "2024": 3.471115,
+     "2025": 4.15165
+    },
+    "sim_avg": 3.8113825,
+    "abs_gap": 2.4613825
+   },
+   {
+    "sigma": 3.6,
+    "sim_by_year": {
+     "2024": 3.576885,
+     "2025": 4.26972
+    },
+    "sim_avg": 3.9233025,
+    "abs_gap": 2.5733025
+   },
+   {
+    "sigma": 3.7,
+    "sim_by_year": {
+     "2024": 3.68417,
+     "2025": 4.38707
+    },
+    "sim_avg": 4.03562,
+    "abs_gap": 2.6856199999999997
+   },
+   {
+    "sigma": 3.8,
+    "sim_by_year": {
+     "2024": 3.78958,
+     "2025": 4.5034
+    },
+    "sim_avg": 4.14649,
+    "abs_gap": 2.79649
+   },
+   {
+    "sigma": 3.9,
+    "sim_by_year": {
+     "2024": 3.895205,
+     "2025": 4.621085
+    },
+    "sim_avg": 4.258145,
+    "abs_gap": 2.9081449999999998
+   },
+   {
+    "sigma": 4.0,
+    "sim_by_year": {
+     "2024": 4.00023,
+     "2025": 4.737415
+    },
+    "sim_avg": 4.3688225,
+    "abs_gap": 3.0188225
+   },
+   {
+    "sigma": 4.1,
+    "sim_by_year": {
+     "2024": 4.10452,
+     "2025": 4.85364
+    },
+    "sim_avg": 4.47908,
+    "abs_gap": 3.1290799999999996
+   },
+   {
+    "sigma": 4.2,
+    "sim_by_year": {
+     "2024": 4.210525,
+     "2025": 4.9673
+    },
+    "sim_avg": 4.588912499999999,
+    "abs_gap": 3.238912499999999
+   },
+   {
+    "sigma": 4.3,
+    "sim_by_year": {
+     "2024": 4.315625,
+     "2025": 5.080365
+    },
+    "sim_avg": 4.697995,
+    "abs_gap": 3.3479949999999996
+   },
+   {
+    "sigma": 4.4,
+    "sim_by_year": {
+     "2024": 4.41946,
+     "2025": 5.19518
+    },
+    "sim_avg": 4.80732,
+    "abs_gap": 3.4573199999999997
+   },
+   {
+    "sigma": 4.5,
+    "sim_by_year": {
+     "2024": 4.523295,
+     "2025": 5.307025
+    },
+    "sim_avg": 4.91516,
+    "abs_gap": 3.56516
+   },
+   {
+    "sigma": 4.6,
+    "sim_by_year": {
+     "2024": 4.62644,
+     "2025": 5.41871
+    },
+    "sim_avg": 5.022575,
+    "abs_gap": 3.6725749999999997
+   },
+   {
+    "sigma": 4.7,
+    "sim_by_year": {
+     "2024": 4.72809,
+     "2025": 5.53031
+    },
+    "sim_avg": 5.1292,
+    "abs_gap": 3.7792
+   },
+   {
+    "sigma": 4.8,
+    "sim_by_year": {
+     "2024": 4.828185,
+     "2025": 5.64001
+    },
+    "sim_avg": 5.234097500000001,
+    "abs_gap": 3.8840975000000006
+   },
+   {
+    "sigma": 4.9,
+    "sim_by_year": {
+     "2024": 4.92729,
+     "2025": 5.7497
+    },
+    "sim_avg": 5.338495,
+    "abs_gap": 3.988495
+   },
+   {
+    "sigma": 5.0,
+    "sim_by_year": {
+     "2024": 5.027515,
+     "2025": 5.857795
+    },
+    "sim_avg": 5.442655,
+    "abs_gap": 4.092655000000001
+   }
+  ]
+ }
+}

@@ -1,8 +1,9 @@
 # Raw third-party scraped pages & backups (excluded from public repo)
 data/raw/
+data/raw_v2/
 data/backup_*/
 
-# Local tooling / virtualenvs
+# Local tooling / virtualenvs / personal notes
 .venv/
 .pytest_cache/
 __pycache__/
@@ -10,3 +11,4 @@ __pycache__/
 .agents/
 .claude/
 .project/
+MEMORY.md
